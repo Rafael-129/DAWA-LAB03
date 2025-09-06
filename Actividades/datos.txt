@@ -1,0 +1,4 @@
+Hola este es un archivo de prueba.
+Aprendiendo sobre Stream en Node.js.
+Procesamiento eficiente de archivos.
+finalizando archivos de pruebas.
